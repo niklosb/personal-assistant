@@ -18,7 +18,7 @@ explicitly future work — it needs real rating history to learn from first.
 
 ## Note schema
 
-Vault location: `vault/Date Nights/`. One note per date night, filename
+Vault location: `vault/Wiki/Date Nights/`. One note per date night, filename
 `YYYY-MM-DD - <short title>.md`.
 
 ```yaml

@@ -6,7 +6,7 @@ description: Import past date nights from Google Calendar into the Obsidian vaul
 # Log date night history
 
 Goal: find past date nights on the user's Google Calendar and turn confirmed
-ones into notes in `vault/Date Nights/`, per the schema in
+ones into notes in `vault/Wiki/Date Nights/`, per the schema in
 `projects/date-nights/README.md`. Read that file first if you haven't
 already — it defines the frontmatter fields and tag taxonomy to use.
 
@@ -37,7 +37,7 @@ already — it defines the frontmatter fields and tag taxonomy to use.
    these, here are tag corrections" flow is faster for them.
 
 4. **Write notes.** For each confirmed event, create
-   `vault/Date Nights/YYYY-MM-DD - <short title>.md` using the schema from
+   `vault/Wiki/Date Nights/YYYY-MM-DD - <short title>.md` using the schema from
    `projects/date-nights/README.md`. Always set `rating: null` — ratings are
    filled in by the user afterward, not part of this skill. If a note for
    that date/title already exists, skip it and mention the skip rather than
