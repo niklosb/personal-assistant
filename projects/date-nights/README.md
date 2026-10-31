@@ -8,13 +8,17 @@ starting from scratch each time.
 1. **Log history** — import past date nights from the calendar into the
    vault (`date-night-log-history` skill). Ratings start blank.
 2. **Rate** — the user rates each logged date night after the fact.
-3. **Plan** (future) — a skill surfaces specific options based on:
+3. **Plan** — a skill surfaces specific options based on:
    - **Preference** — learned from rating history.
    - **Variety** — what's been done recently vs. not, from tag recency.
    - **Uniqueness/opportunity** — what's currently happening in the city.
 
-Only step 1 (and the scaffolding for step 2) is built so far. Step 3 is
-explicitly future work — it needs real rating history to learn from first.
+All three steps are built: `date-night-log-history` (import), `date-night-rate`
+(fill in `rating`/`notes` on logged nights), `date-night-plan` (preference +
+variety + a web-search step for city opportunities). `date-night-plan`'s
+suggestions are only as good as the rating history behind them — thin
+history still means weak recommendations, so keep running `date-night-rate`
+periodically.
 
 ## Note schema
 
@@ -51,8 +55,8 @@ Always include `date-night` plus 1+ descriptive tags, e.g.:
 
 - [x] `date-night-log-history` skill — extract calendar events, categorize
       and confirm with the user, write notes.
-- [ ] Rating pass — prompt to fill in `rating`/`notes` on logged nights that
-      are missing them.
-- [ ] `date-night-plan` skill — preference + variety + city-opportunity
-      based suggestions. Needs a real source for "what's happening in the
-      city" (TBD — likely a web search step at plan time).
+- [x] `date-night-rate` skill (built 2026-10-31) — prompt to fill in
+      `rating`/`notes` on logged nights that are missing them.
+- [x] `date-night-plan` skill (built 2026-10-31) — preference + variety +
+      city-opportunity based suggestions, using a web search step for
+      "what's happening in the city."

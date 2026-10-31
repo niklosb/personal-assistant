@@ -44,7 +44,10 @@ structure rather than invented.
    processed decision, not a reason to leave it sitting in Raw/ forever).
 
 4. **Write/update destination notes**, then move each processed raw file
-   from `Raw/...` into `Processed/`, keeping its original filename.
+   from `Raw/...` into `Processed/`, keeping its original filename. If a
+   note lands in `Wiki/` (new or renamed), add/update its one-line entry in
+   `vault/Wiki/Index.md` in the same pass. If it names a person without
+   their own page yet, give them one and add them to `vault/Wiki/People.md`.
 
 5. **Summarize.** Report how many notes were created/updated, how many raw
    items were skipped-but-archived, and what's left unprocessed in `Raw/`

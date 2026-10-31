@@ -41,7 +41,8 @@ already — it defines the frontmatter fields and tag taxonomy to use.
    `projects/date-nights/README.md`. Always set `rating: null` — ratings are
    filled in by the user afterward, not part of this skill. If a note for
    that date/title already exists, skip it and mention the skip rather than
-   overwriting.
+   overwriting. Add/update each new note's one-line entry in
+   `vault/Wiki/Index.md` in the same pass.
 
 5. **Summarize.** Report how many notes were created and how many
    candidates were skipped/declined.
